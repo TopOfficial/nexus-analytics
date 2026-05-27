@@ -1,0 +1,12 @@
+anthropic
+streamlit
+plotly
+pandas
+numpy
+requests
+beautifulsoup4
+python-dotenv
+reportlab
+kaleido
+openpyxl
+lxml
