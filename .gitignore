@@ -4,5 +4,4 @@ __pycache__/
 *.pyc
 bot.log
 watchlist.json
-*.png
 .DS_Store
